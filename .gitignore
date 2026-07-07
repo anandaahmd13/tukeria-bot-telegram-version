@@ -1,0 +1,9 @@
+# Secrets & session — never commit these
+.env
+cookies.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
